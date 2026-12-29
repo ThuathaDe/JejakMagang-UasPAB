@@ -1,0 +1,32 @@
+name: magangflow_flutter
+description: Aplikasi Absensi & Kolaborasi Magang/PKL dengan Peer Experience Match, OCR Scan Memo Offline, dan Generator Poin CV Otomatis.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  supabase_flutter: ^2.8.0
+  image_picker: ^1.1.2
+  google_mlkit_text_recognition: ^0.13.1
+  geolocator: ^13.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.3
+
+flutter:
+  uses-material-design: true
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icon.jpg"
+  adaptive_icon_background: "#1565C0"
+  adaptive_icon_foreground: "assets/icon.jpg"
